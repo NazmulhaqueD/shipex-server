@@ -1,4 +1,6 @@
 import express, { type Request, type Response } from "express";
+import { authRoute } from "./modules/auth/auth.route";
+import { userRoute } from "./modules/user/user.route";
 const app = express();
 
 // middleware
@@ -13,5 +15,8 @@ app.get("/", (req: Request, res: Response) => {
     message: "Hello Shipex Server",
   });
 });
+
+app.use("/api/auth", authRoute);
+app.use("/api/users", userRoute);
 
 export default app;

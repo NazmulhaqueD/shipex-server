@@ -7,6 +7,18 @@ export const pool = new Pool({
 
 export const initDb = async () => {
   try {
+    await pool.query(`
+      CREATE TABLE IF NOT EXISTS users(
+      id SERIAL PRIMARY KEY,
+      name VARCHAR(20),
+      email VARCHAR(30) UNIQUE NOT NULL,
+      password TEXT NOT NULL,
+      role VARCHAR(10) DEFAULT 'user',
+      created_at TIMESTAMP DEFAULT NOW(),
+      updated_at TIMESTAMP DEFAULT NOW()
+      )
+      `);
+      
     console.log("Database connection successfully!");
   } catch (error) {
     console.log(error);
