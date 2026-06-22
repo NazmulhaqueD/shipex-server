@@ -100,3 +100,39 @@ Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782147597608
 Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782147899835
 
 Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782147934461
+
+Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782148342881
+
+Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782148355150
+
+Method: POST ------- URL: /api/profiles ------- Time: 1782149459670
+
+Method: POST ------- URL: /api/profiles ------- Time: 1782149482575
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782150064112
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782150071079
+
+Method: POST ------- URL: /api/auth/login ------- Time: 1782150082603
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782150103679
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782150109614
+
+Method: POST ------- URL: /api/profiles ------- Time: 1782150166978
+
+Method: POST ------- URL: /api/profiles ------- Time: 1782150184647
+
+Method: POST ------- URL: /api/profiles ------- Time: 1782150202679
+
+Method: POST ------- URL: /api/profiles ------- Time: 1782150229275
+
+Method: POST ------- URL: /api/profiles ------- Time: 1782150264601
+
+Method: POST ------- URL: /api/profiles ------- Time: 1782150292522
+
+Method: POST ------- URL: /api/profiles ------- Time: 1782150453160
+
+Method: POST ------- URL: /api/profiles ------- Time: 1782150472209
+
+Method: POST ------- URL: /api/profiles ------- Time: 1782150689554
