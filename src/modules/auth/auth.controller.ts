@@ -22,6 +22,27 @@ const userRegister = async (req: Request, res: Response) => {
   }
 };
 
+const userLogin = async (req: Request, res: Response) => {
+  try {
+    const result = await authService.userLoginIntoDb(req.body);
+
+    sendResponse(res, {
+      statusCode: 200,
+      success: true,
+      message: "User Login successfully",
+      data: result,
+    });
+  } catch (error) {
+    sendResponse(res, {
+      statusCode: 500,
+      success: false,
+      message: "Internal Server Error",
+      error: error,
+    });
+  }
+};
+
 export const authController = {
   userRegister,
+  userLogin,
 };
