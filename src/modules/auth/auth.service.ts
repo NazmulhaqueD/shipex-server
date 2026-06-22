@@ -1,5 +1,5 @@
 import bcrypt from "bcrypt";
-import jwt from "jsonwebtoken";
+import jwt, { type JwtPayload } from "jsonwebtoken";
 import config from "../../config";
 import { pool } from "../../db";
 import type { IUser } from "../user/user.interface";
@@ -69,7 +69,47 @@ const userLoginIntoDb = async (payload: {
   return { accessToken, refreshToken };
 };
 
+const generateAccessToken = async (token: string) => {
+  if (!token) {
+    throw new Error("Unauthorized!!");
+  }
+
+  const decoded = (await jwt.verify(
+    token,
+    config.refresh_token_secret as string,
+  )) as JwtPayload;
+
+  const userData = await pool.query(
+    `
+    SELECT * FROM users WHERE email=$1
+    `,
+    [decoded.email],
+  );
+
+  const user = userData.rows[0];
+  if (!user) {
+    throw new Error("User not found!");
+  }
+
+  const jwtPayload = {
+    id: user.id,
+    name: user.name,
+    email: user.email,
+    password: user.password,
+    role: user.role,
+  };
+
+  const accessToken = jwt.sign(
+    jwtPayload,
+    config.access_token_secret as string,
+    { expiresIn: "1d" },
+  );
+
+  return {accessToken}
+};
+
 export const authService = {
   userRegisterIntoDb,
   userLoginIntoDb,
+  generateAccessToken,
 };

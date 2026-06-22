@@ -1,0 +1,102 @@
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782138126975
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782138135390
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782138239135
+
+Method: POST ------- URL: /api/auth/login ------- Time: 1782138249448
+
+Method: POST ------- URL: /api/auth/login ------- Time: 1782139083301
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782139087798
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782139300369
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782139492381
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782139957013
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782140011667
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782140026728
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782140056772
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782140101571
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782140123541
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782140223699
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782140233145
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782140360818
+
+Method: POST ------- URL: /api/auth/login ------- Time: 1782140415961
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782140432718
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782140569127
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782140587352
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782140606830
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782141462763
+
+Method: POST ------- URL: /api/auth/register ------- Time: 1782141518237
+
+Method: POST ------- URL: /api/auth/login ------- Time: 1782141539907
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782141559793
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782141569441
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782141583195
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782141598146
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782141721956
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782141748554
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782142039886
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782142191663
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782142204907
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782142237095
+
+Method: GET ------- URL: /api/users/ ------- Time: 1782142279682
+
+Method: GET ------- URL: /api/users ------- Time: 1782142757324
+
+Method: POST ------- URL: /api/auth/login ------- Time: 1782142987249
+
+Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782143589389
+
+Method: POST ------- URL: /api/auth/login ------- Time: 1782143681741
+
+Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782143713147
+
+Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782143752051
+
+Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782143812739
+
+Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782143982780
+
+Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782147363200
+
+Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782147395159
+
+Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782147444601
+
+Method: POST ------- URL: /api/auth/login ------- Time: 1782147590085
+
+Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782147597608
+
+Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782147899835
+
+Method: POST ------- URL: /api/auth/refresh-token/ ------- Time: 1782147934461

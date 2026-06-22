@@ -4,6 +4,6 @@ export type IUser = {
   email: string;
   password: string;
   role: "user" | "admin" | "agent";
-  created_at: string;
-  updated_at: string;
+  created_at?: string;
+  updated_at?: string;
 };

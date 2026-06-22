@@ -1,4 +1,6 @@
+import cookieParser from "cookie-parser";
 import express, { type Request, type Response } from "express";
+import logger from "./middleware/logger";
 import { authRoute } from "./modules/auth/auth.route";
 import { userRoute } from "./modules/user/user.route";
 const app = express();
@@ -7,7 +9,8 @@ const app = express();
 app.use(express.json());
 app.use(express.text());
 app.use(express.urlencoded({ extended: true }));
-
+app.use(cookieParser());
+app.use(logger);
 // Api end point route
 app.get("/", (req: Request, res: Response) => {
   res.status(200).json({
