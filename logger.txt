@@ -136,3 +136,7 @@ Method: POST ------- URL: /api/profiles ------- Time: 1782150453160
 Method: POST ------- URL: /api/profiles ------- Time: 1782150472209
 
 Method: POST ------- URL: /api/profiles ------- Time: 1782150689554
+
+Method: POST ------- URL: /api/profiles ------- Time: 1782152092270
+
+Method: POST ------- URL: /api/auth/login ------- Time: 1782152098156

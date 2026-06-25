@@ -12,6 +12,7 @@ app.use(express.text());
 app.use(express.urlencoded({ extended: true }));
 app.use(cookieParser());
 app.use(logger);
+
 // Api end point route
 app.get("/", (req: Request, res: Response) => {
   res.status(200).json({
